@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="里村鴻太の研究紹介。XRISMを用いた大質量X線連星と鉄輝線のパルス解析。">
+  <title>里村鴻太 — 研究紹介</title>
+  <style>
+    body { max-width: 900px; margin: 2rem auto; padding: 0 1.25rem; color: #222; background: #fff; font: 16px/1.8 sans-serif; }
+    header { border-bottom: 1px solid #ccc; padding-bottom: 1rem; margin-bottom: 2rem; }
+    .header-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; }
+    h1 { font-size: 1.8rem; margin: 0 0 .25rem; }
+    nav { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: .7rem; }
+    nav a { display: inline-block; padding: .25rem .7rem; border: 1px solid #ccc; border-radius: 3px; color: #222; text-decoration: none; }
+    nav a:hover { background: #f4f4f4; }
+    nav a:focus-visible { outline: 2px solid #555; outline-offset: 2px; }
+    .lang-button { background: #fff; border: 1px solid #999; border-radius: 3px; padding: .25rem .65rem; color: #222; font: inherit; cursor: pointer; }
+    .lang-button:hover { background: #f4f4f4; }
+    main { min-height: 65vh; }
+    section { margin: 2.2rem 0; }
+    h2 { font-size: 1.35rem; border-bottom: 1px solid #ddd; padding-bottom: .25rem; }
+    h3 { font-size: 1.05rem; margin-bottom: .2rem; }
+    p { margin-top: .4rem; }
+    li { margin: .45rem 0; }
+    .date { color: #555; white-space: nowrap; }
+    .image-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+    figure { margin: 0; }
+    figure img { display: block; width: 100%; height: 240px; object-fit: contain; background: #f7f7f7; }
+    .spectrum-figure { max-width: 760px; margin: 1.2rem auto; }
+    .spectrum-figure img { height: auto; max-height: none; }
+    figcaption { color: #555; font-size: .85rem; margin-top: .35rem; }
+    footer { border-top: 1px solid #ccc; color: #555; font-size: .9rem; padding: 1rem 0; }
+    .en { display: none; }
+    body.english .ja { display: none; }
+    body.english .en { display: revert; }
+    @media (max-width: 600px) {
+      body { margin-top: 1rem; }
+      nav a { display: inline-block; }
+      .image-row { grid-template-columns: 1fr; }
+      figure img { height: auto; max-height: 260px; }
+    }
+  </style>
+</head>
+<body>
+  <header id="top">
+    <div class="header-row">
+      <div>
+        <h1><span class="ja">里村 鴻太</span><span class="en">Kota Satomura</span></h1>
+        <div>
+          <span class="ja">東京大学大学院 理学系研究科 物理学専攻 / ISAS・JAXA 山口研究室</span>
+          <span class="en">Department of Physics, Graduate School of Science, The University of Tokyo / Yamaguchi Laboratory, ISAS/JAXA</span>
+        </div>
+      </div>
+      <button class="lang-button" id="languageToggle" type="button" aria-label="Switch to English" aria-pressed="false">EN</button>
+    </div>
+    <nav aria-label="Page navigation">
+      <a href="#profile"><span class="ja">プロフィール</span><span class="en">Profile</span></a>
+      <a href="#research"><span class="ja">研究</span><span class="en">Research</span></a>
+      <a href="#activities"><span class="ja">研究会発表</span><span class="en">Conferences</span></a>
+      <a href="#paper"><span class="ja">論文</span><span class="en">Papers</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="profile">
+      <h2><span class="ja">プロフィール</span><span class="en">Profile</span></h2>
+      <p>
+        <span class="ja">東京大学大学院理学系研究科の修士課程に在籍し、ISAS/JAXA 山口研究室を拠点に研究しています。X線観測を通じて、ブラックホールや中性子星などのコンパクト天体の周辺に広がるプラズマ構造を明らかにすることを目指しています。XRISMを用いた大質量X線連星の観測に取り組み、中性鉄・低電離鉄の分光解析やパルス解析を行っています。</span>
+        <span class="en">I am a master's student in the Graduate School of Science at the University of Tokyo, conducting research at Yamaguchi Laboratory, ISAS/JAXA. Through X-ray observations, I aim to reveal the plasma structures around compact objects such as black holes and neutron stars. Using XRISM, I study high-mass X-ray binaries, with a focus on neutral and low-ionization iron spectroscopy and pulse analysis.</span>
+      </p>
+      <p><span class="ja">研究室：</span><span class="en">Laboratory: </span><a href="https://yamaguchi-astro.isas.jaxa.jp/">ISAS/JAXA Yamaguchi Laboratory</a></p>
+      <div class="image-row">
+        <figure>
+          <img src="images/xrism.jpg" alt="XRISM X線分光撮像衛星の想像図" loading="eager" decoding="sync">
+          <figcaption>
+            <span class="ja">XRISM X線分光撮像衛星（画像：<a href="https://www.isas.jaxa.jp/home/research-portal/en/project-research-associate/13_kanemaru/">ISAS/JAXA</a>）</span><span class="en">XRISM X-ray observatory (image: <a href="https://www.isas.jaxa.jp/home/research-portal/en/project-research-associate/13_kanemaru/">ISAS/JAXA</a>)</span>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="images/hmxb-nasa.jpg" alt="大質量X線連星の想像図" loading="eager" decoding="sync">
+          <figcaption>
+            <span class="ja">大質量X線連星（HMXB）の想像図（画像：<a href="https://svs.gsfc.nasa.gov/10507/">Walt Feimer / NASA Goddard</a>）</span><span class="en">Artist's impression of a high-mass X-ray binary (image: <a href="https://svs.gsfc.nasa.gov/10507/">Walt Feimer / NASA Goddard</a>)</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="research">
+      <h2><span class="ja">研究</span><span class="en">Research</span></h2>
+      <p>
+        <span class="ja">XRISM/Resolveの高分解能分光により、ブラックホールや中性子星などのコンパクト天体と大質量星からなるHMXBのスペクトルを、詳しく調べられるようになりました。スペクトルは、連星系を取り巻くプラズマの状態や構造を知る手がかりになります。私は鉄輝線に注目し、パルス解析と低電離鉄モデルを用いた分光解析から、コンパクト天体周辺の物質を調べています。</span>
+        <span class="en">High-resolution spectroscopy with XRISM/Resolve allows us to study spectra of high-mass X-ray binaries (HMXBs), systems containing a compact object such as a black hole or neutron star and a massive companion star, in greater detail. These spectra provide clues to the plasma surrounding the binary. My research focuses on iron emission lines, using pulse analysis and spectroscopy with an existing low-ionization iron model to study material around compact objects.</span>
+      </p>
+      <figure class="spectrum-figure">
+        <img src="images/cygx3-spectrum.jpg" alt="XRISM Resolveで観測したCyg X-3のX線スペクトル。Fe K領域を拡大表示。" loading="eager" decoding="sync">
+        <figcaption><span class="ja">XRISM/Resolveで観測したCyg X-3のスペクトルとFe K領域。</span><span class="en">XRISM/Resolve spectrum of Cyg X-3, with a close-up of the Fe K region.</span> <span>(<a href="https://svs.gsfc.nasa.gov/14707/">NASA Goddard; credit: JAXA/NASA/XRISM Collaboration</a>)</span></figcaption>
+      </figure>
+    </section>
+
+    <section id="activities">
+      <h2><span class="ja">研究会・発表</span><span class="en">Conferences & Presentations</span></h2>
+      <ul>
+        <li><span class="date"><span class="ja">2026年11月</span><span class="en">Nov 2026</span></span>　<span class="ja">連星系・変光星研究会 2026（金沢）</span><span class="en">Binary Stars and Variable Stars Research Meeting 2026 (Kanazawa)</span><br><span class="ja">「XRISMの鉄Kα輝線パルス応答から探るVela X-1の中性物質分布」</span><span class="en">“Probing the Distribution of Neutral Material in Vela X-1 through the Fe Kα Pulse Response Observed with XRISM”</span></li>
+        <li><span class="date"><span class="ja">2026年9月</span><span class="en">Sep 2026</span></span>　<span class="ja">日本天文学会 2026年秋季年会（岡山）</span><span class="en">Astronomical Society of Japan Autumn Meeting 2026 (Okayama)</span><br><span class="ja">「XRISMの鉄Kα輝線パルス応答から探るVela X-1の降着流」</span><span class="en">“Probing the Accretion Flow in Vela X-1 through the Fe Kα Pulse Response Observed with XRISM”</span></li>
+        <li><span class="date"><span class="ja">2026年8月</span><span class="en">Aug 2026</span></span>　<span class="ja">XRISM Science Workshop for Young Researchers 2026（埼玉、ポスター）</span><span class="en">XRISM Science Workshop for Young Researchers 2026 (Saitama; poster)</span><br>“Probing the Distribution of Neutral Material in Vela X-1 through the Fe Kα Pulse Response Observed with XRISM”</li>
+        <li><span class="date"><span class="ja">2026年8月</span><span class="en">Aug 2026</span></span>　<span class="ja">第56回 天文・天体物理若手夏の学校（長野）</span><span class="en">56th Astronomy and Astrophysics Young Researchers Summer School (Nagano)</span><br><span class="ja">「XRISMの鉄Kα輝線パルス応答から探るVela X-1の中性物質分布」</span><span class="en">“Probing the Distribution of Neutral Material in Vela X-1 through the Fe Kα Pulse Response Observed with XRISM”</span></li>
+      </ul>
+    </section>
+
+    <section id="paper">
+      <h2><span class="ja">論文</span><span class="en">Papers</span></h2>
+      <ul>
+        <li><span class="ja">掲載情報はありません。</span><span class="en">No publications listed.</span></li>
+      </ul>
+    </section>
+
+    <section id="career">
+      <h2><span class="ja">経歴</span><span class="en">Education</span></h2>
+      <ul>
+        <li><span class="date"><span class="ja">2026年3月</span><span class="en">Mar 2026</span></span>　<span class="ja">東京大学 理学部 物理学科 卒業</span><span class="en">B.S. in Physics, The University of Tokyo</span></li>
+        <li><span class="date"><span class="ja">2026年4月</span><span class="en">Apr 2026</span></span>　<span class="ja">東京大学大学院 理学系研究科 物理学専攻 修士課程 入学</span><span class="en">Entered the M.S. program in Physics, Graduate School of Science, The University of Tokyo</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>© 2026 <span class="ja">里村 鴻太</span><span class="en">Kota Satomura</span></footer>
+  <script>
+    const button = document.getElementById('languageToggle');
+    button.addEventListener('click', () => {
+      const english = document.body.classList.toggle('english');
+      document.documentElement.lang = english ? 'en' : 'ja';
+      button.textContent = english ? '日本語' : 'EN';
+      button.setAttribute('aria-pressed', String(english));
+      button.setAttribute('aria-label', english ? 'Switch to Japanese' : 'Switch to English');
+      document.title = english ? 'Kota Satomura — Research' : '里村鴻太 — 研究紹介';
+    });
+  </script>
+</body>
+</html>
